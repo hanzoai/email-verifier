@@ -1,6 +1,6 @@
 module github.com/hanzoai/email-verifier
 
-go 1.25.0
+go 1.27.1
 
 require (
 	github.com/hbollon/go-edlib v1.8.0
