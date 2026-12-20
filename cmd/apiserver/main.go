@@ -285,8 +285,6 @@ func main() {
 	router.POST("/v1/email/verify", srv.handlePostVerify)
 	router.OPTIONS("/v1/email/verify", srv.handleOptions)
 
-
-
 	port := os.Getenv("PORT")
 	if port == "" {
 		port = "8080"
